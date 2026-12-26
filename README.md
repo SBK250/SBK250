@@ -1,87 +1,48 @@
 # Hi, I'm Sai Baba Kancherla 👋
 
-### M.Sc. Applied Data Science & AI | Data Analytics | Business Intelligence
+**Data Analytics | Business Intelligence | Applied Data Science & AI**
 
-📍 Nuremberg, Germany
-🎓 SRH University
-💼 Open to **Werkstudent & Internship opportunities in Germany**
+📍 Nürnberg–Erlangen metropolitan region, Germany  
+🎓 M.Sc. Applied Data Science & Artificial Intelligence (Business Analytics), SRH University | 2026–2028  
+💼 Open to Werkstudent and internship opportunities in Germany
 
-I am a Master's student in **Applied Data Science & Artificial Intelligence**, with 2.5 years of professional experience in healthcare operations, reporting and data-driven processes.
+[Portfolio](https://sbk250.github.io/) · [LinkedIn](https://www.linkedin.com/in/sai-baba-kancherla-a5157220a/) · [GitHub](https://github.com/SBK250)
 
-I combine **Python, SQL, Power BI, Excel, statistics, machine learning and AI** to transform data into actionable business insights.
+## About me
 
-## 🔎 What I'm Looking For
+I bring 2.5+ years of professional experience in US healthcare revenue cycle operations, MIS reporting, KPI monitoring and dashboard development. I am now expanding that business experience through my master's studies in data science and AI.
 
-I'm currently seeking **Werkstudent or Internship opportunities** in:
+My focus is turning raw data into reliable reports, meaningful visualizations and actionable business recommendations using SQL, Python, Excel, Power BI and Tableau.
 
-* Data Analytics
-* Business Analytics
-* Business Intelligence
-* Data Science
-* AI / Machine Learning
-* Healthcare Analytics
-* Reporting & Dashboard Development
+## Featured projects
 
-## 🛠️ Technical Skills
+| Project | Business problem | Technologies |
+| --- | --- | --- |
+| [InsightAI – Business Analyst](https://github.com/SBK250/InsightAI-Business-Analyst) | Automate exploratory analysis and visualization of business datasets | Python, Streamlit, Pandas, Plotly |
+| [Healthcare Readmission Analytics](https://github.com/SBK250/healthcare-readmission-analytics) | Explore hospital readmission patterns to support healthcare analytics | Python, Pandas, Jupyter |
+| [Advanced Fraud Detection](https://github.com/SBK250/Advanced-Fraud-Detection-ML) | Identify potentially fraudulent transactions through machine learning and model evaluation | Python, scikit-learn, SHAP |
+| [Master's Data Science Projects](https://github.com/SBK250/masters-data-science-projects) | Apply data analytics, statistics and predictive modeling to academic business problems | Python, Jupyter, statistics |
 
-**Programming & Data**
+## Technical skills
 
-`Python` `SQL` `Pandas` `NumPy` `Scikit-learn`
+| Area | Tools and methods |
+| --- | --- |
+| Data analysis | SQL, Python, Pandas, NumPy, Excel, VBA |
+| Business intelligence | Power BI, Tableau, Plotly, KPI reporting, dashboard development |
+| Statistics & machine learning | Exploratory data analysis, hypothesis testing, classification, scikit-learn, model evaluation |
+| Applied AI | LLMs, retrieval-augmented generation (RAG), Streamlit |
+| Development | Git, GitHub, Jupyter Notebook, PostgreSQL, SQLite |
 
-**Business Intelligence & Visualization**
+## Professional experience
 
-`Power BI` `Excel` `Tableau` `Plotly`
+- **ECLAT Health Solutions** – Senior AR Executive (Mar 2025 – Oct 2025)
+- **ACN Healthcare** – Senior AR Executive (Jun 2024 – Mar 2025)
+- **Ascent Business Solutions** – Senior AR Associate (Apr 2023 – May 2024)
 
-**AI & Machine Learning**
+Areas of experience: healthcare revenue cycle management, operational reporting, performance dashboards and data-driven process improvement.
 
-`Machine Learning` `Generative AI` `LLMs` `RAG` `LangChain` `LlamaIndex`
+## Career interests
 
-**Development & Tools**
+Data Analyst · Business Intelligence Analyst · Business Analytics · Data Science · Healthcare Analytics
 
-`Streamlit` `Jupyter` `Git` `GitHub` `PostgreSQL` `SQLite`
-
-## 🚀 Featured Projects
-
-### 🤖 InsightAI — AI Business Analyst
-
-AI-powered business analytics application designed to help users upload business data and generate automated data profiling, analysis and insights.
-
-**Tech:** Python · Streamlit · Pandas · NumPy · Plotly · AI
-
-[View Project](https://github.com/SBK250/InsightAI-Business-Analyst)
-
-### 🏥 Healthcare Readmission Analytics
-
-Healthcare analytics project focused on exploring hospital readmission patterns through data cleaning, exploratory analysis and statistical investigation.
-
-**Tech:** Python · Pandas · Jupyter · Data Analysis
-
-[View Project](https://github.com/SBK250/healthcare-readmission-analytics)
-
-### 🛡️ Advanced Fraud Detection
-
-Machine learning project focused on fraud detection using feature engineering, model evaluation, cross-validation and explainability.
-
-**Tech:** Python · Scikit-learn · Machine Learning · SHAP
-
-[View Project](https://github.com/SBK250/Advanced-Fraud-Detection-ML)
-
-### 📊 Data Analytics & Business Intelligence Projects
-
-Collection of academic and practical projects covering data analytics, business intelligence, machine learning and healthcare analytics.
-
-[View Projects](https://github.com/SBK250/masters-data-science-projects)
-
-## 🌐 Portfolio
-
-Explore my projects and case studies:
-
-**https://sbk250.github.io/**
-
-## 🤝 Let's Connect
-
-[LinkedIn](https://www.linkedin.com/in/sai-baba-kancherla-a5157220a) · [GitHub](https://github.com/SBK250)
-
----
-
-*Open to connecting with recruiters, hiring managers and professionals working in Data, Analytics, BI and AI.*
+I am interested in roles where I can combine business understanding, analytics and practical AI applications to solve real problems.
